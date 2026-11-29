@@ -1,0 +1,23 @@
+## Hi, I'm Mudassir 👋
+
+Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8n workflows, web scrapers and Excel reporting tools** that save small businesses hours every week.
+
+**Open for freelance work:** n8n / AI automation · web scraping & data extraction · Python scripts and Excel reports.
+
+### ⚡ n8n + AI automation
+| Project | What it does |
+|---|---|
+| [AI Invoice Extractor](https://github.com/Shaikh-Saab/n8n-ai-invoice-extractor) | PDF invoices → AI extracts every field → totals checked with maths → stored. Wrong totals are flagged. |
+| [Competitor Price Monitor](https://github.com/Shaikh-Saab/n8n-competitor-price-monitor) | Checks competitor stores every morning, detects price drops, sell-outs and new products, writes an AI briefing. |
+| [AI Lead Qualifier](https://github.com/Shaikh-Saab/n8n-ai-lead-qualifier) | Website enquiries → AI scores and categorises them, filters spam and drafts a reply. |
+
+### 🐍 Python & data
+| Project | What it does |
+|---|---|
+| [Book Scraper](https://github.com/Shaikh-Saab/book-scraper) | Crawls a 1,000-product catalogue with retries and parallel requests → clean CSV, JSON and Excel. |
+| [Sales Report Automation](https://github.com/Shaikh-Saab/sales-report-automation) | Merges messy branch Excel/CSV files, cleans them and builds a formatted report with KPIs and charts. |
+| [AI Job Assistant](https://github.com/Shaikh-Saab/ai-job-assistant) | Finds and ranks AI jobs, drafts tailored applications. Next.js + Prisma + Anthropic API. |
+
+**Tools:** Python · n8n · Ollama / local LLMs · OpenAI & Claude APIs · Playwright · pandas · Excel automation · Docker · Git
+
+📫 Let's talk on [LinkedIn](https://www.linkedin.com/in/muhammad-mudassir-0b44a4337)
