@@ -17,6 +17,7 @@ Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8
 | [AI Support Chatbot](https://github.com/Shaikh-Saab/ai-support-chatbot) | Answers customer questions only from the store's policies, with sources, in English, Urdu or Roman Urdu. Hands off what it doesn't know. 12/12 test questions passed. |
 | [Sales Dashboard](https://github.com/Shaikh-Saab/sales-dashboard-streamlit) | Streamlit dashboard: KPIs vs previous period, filters, charts, top products and an AI-written summary. |
 | [AI CV Screener](https://github.com/Shaikh-Saab/ai-cv-screener) | Ranks PDF CVs against a job description: skills and experience counted in code, AI reads dates and roles. Ranked Excel + HTML shortlist. |
+| [Freelance Command Center](https://github.com/Shaikh-Saab/freelance-command-center) | Daily dashboard on an Excel leads tracker: today's replies and follow-ups with 1-click links, pipeline, reply rate by channel, income goal. Edits save back to Excel. |
 
 ### 🐍 Python & data
 | Project | What it does |
