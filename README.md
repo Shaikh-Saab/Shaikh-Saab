@@ -11,6 +11,12 @@ Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8
 | [Competitor Price Monitor](https://github.com/Shaikh-Saab/n8n-competitor-price-monitor) | Checks competitor stores every morning, detects price drops, sell-outs and new products, writes an AI briefing. |
 | [AI Lead Qualifier](https://github.com/Shaikh-Saab/n8n-ai-lead-qualifier) | Website enquiries → AI scores and categorises them, filters spam and drafts a reply. |
 
+### 🤖 AI apps & dashboards
+| Project | What it does |
+|---|---|
+| [AI Support Chatbot](https://github.com/Shaikh-Saab/ai-support-chatbot) | Answers customer questions only from the store's policies, with sources, in English, Urdu or Roman Urdu. Hands off what it doesn't know. 12/12 test questions passed. |
+| [Sales Dashboard](https://github.com/Shaikh-Saab/sales-dashboard-streamlit) | Streamlit dashboard: KPIs vs previous period, filters, charts, top products and an AI-written summary. |
+
 ### 🐍 Python & data
 | Project | What it does |
 |---|---|
@@ -18,6 +24,6 @@ Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8
 | [Sales Report Automation](https://github.com/Shaikh-Saab/sales-report-automation) | Merges messy branch Excel/CSV files, cleans them and builds a formatted report with KPIs and charts. |
 | [AI Job Assistant](https://github.com/Shaikh-Saab/ai-job-assistant) | Finds and ranks AI jobs, drafts tailored applications. Next.js + Prisma + Anthropic API. |
 
-**Tools:** Python · n8n · Ollama / local LLMs · OpenAI & Claude APIs · Playwright · pandas · Excel automation · Docker · Git
+**Tools:** Python · FastAPI · Streamlit · n8n · Ollama / local LLMs · OpenAI & Claude APIs · Playwright · pandas · Excel automation · Docker · Git
 
 📫 Let's talk on [LinkedIn](https://www.linkedin.com/in/muhammad-mudassir-0b44a4337)
