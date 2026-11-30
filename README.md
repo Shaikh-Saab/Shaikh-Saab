@@ -23,6 +23,7 @@ Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8
 ### 🐍 Python & data
 | Project | What it does |
 |---|---|
+| [Mandi Price Tracker](https://github.com/Shaikh-Saab/mandi-price-tracker) | Official daily wholesale prices for 12 grains and pulses from 37 Punjab mandis (AMIS) into one Excel file with trends, a market-by-market view and checks that flag typos at the source. |
 | [Book Scraper](https://github.com/Shaikh-Saab/book-scraper) | Crawls a 1,000-product catalogue with retries and parallel requests → clean CSV, JSON and Excel. |
 | [Sales Report Automation](https://github.com/Shaikh-Saab/sales-report-automation) | Merges messy branch Excel/CSV files, cleans them and builds a formatted report with KPIs and charts. |
 | [AI Job Assistant](https://github.com/Shaikh-Saab/ai-job-assistant) | Finds and ranks AI jobs, drafts tailored applications. Next.js + Prisma + Anthropic API. |
