@@ -23,6 +23,7 @@ Python developer and student at APU (Kuala Lumpur). I build **AI automations, n8
 ### 🐍 Python & data
 | Project | What it does |
 |---|---|
+| [Invoice & GST App](https://github.com/Shaikh-Saab/invoice-gst-app) | Sales tax invoices as PDF (NTN/STRN, 18% GST, amount in words in lakh/crore), an Excel ledger, and a dashboard of sales, tax collected and overdue bills for Pakistani shops. |
 | [Mandi Price Tracker](https://github.com/Shaikh-Saab/mandi-price-tracker) | Official daily wholesale prices for 12 grains and pulses from 37 Punjab mandis (AMIS) into one Excel file with trends, a market-by-market view and checks that flag typos at the source. |
 | [Book Scraper](https://github.com/Shaikh-Saab/book-scraper) | Crawls a 1,000-product catalogue with retries and parallel requests → clean CSV, JSON and Excel. |
 | [Sales Report Automation](https://github.com/Shaikh-Saab/sales-report-automation) | Merges messy branch Excel/CSV files, cleans them and builds a formatted report with KPIs and charts. |
